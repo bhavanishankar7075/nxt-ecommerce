@@ -1,0 +1,66 @@
+/* Prime Deals Section Heading */
+.primedeals-list-heading {
+  color: #475569;
+  font-family: 'Roboto', sans-serif;
+  font-size: 32px;
+  font-weight: 500;
+  margin-top: 48px;
+  text-align: center; /* Center the heading */
+}
+
+/* Product List Styling */
+.products-list {
+  display: flex;
+  flex-wrap: wrap;
+  padding-left: 0;
+  justify-content: center; /* Center the products */
+  gap: 20px; /* Add some space between product cards */
+}
+
+/* Prime Image Register */
+.register-prime-img {
+  margin-top: 30px;
+  text-align: center; /* Center the image */
+}
+
+/* Loader Container */
+.primedeals-loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 60vh;
+  text-align: center; /* Center any text inside the loader */
+}
+
+/* Responsive Design for Small Screens */
+@media (max-width: 768px) {
+  .primedeals-list-heading {
+    font-size: 28px; /* Adjust the font size for smaller screens */
+    margin-top: 30px; /* Adjust top margin */
+  }
+
+  .products-list {
+    flex-direction: column; /* Stack the products vertically */
+    align-items: center; /* Center the product cards */
+  }
+
+  .register-prime-img {
+    margin-top: 20px; /* Reduce margin for smaller screens */
+  }
+}
+
+@media (max-width: 480px) {
+  .primedeals-list-heading {
+    font-size: 24px; /* Further reduce font size on very small screens */
+    margin-top: 20px; /* Adjust top margin */
+  }
+
+  .products-list {
+    gap: 15px; /* Reduce gap between product items */
+  }
+
+  .register-prime-img {
+    margin-top: 15px; /* Reduce margin */
+  }
+}
+
